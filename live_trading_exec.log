@@ -254,3 +254,7 @@
    -> [PF1 FUTURES BUY] UNITDSPR.NS @ ₹1433.87 | Margin Blocked: ₹89,616.88
    -> [PF2 CASH BUY]    NMDC.NS @ ₹1461.86 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 64 | Active PF2: 64 | Estimated P&L: ₹-1,258.22
+[2026-12-02 02:17:31] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] PREMIERENE.NS @ ₹963.88 | Margin Blocked: ₹60,242.50
+   -> [PF2 CASH BUY]    DELHIVERY.NS @ ₹1268.98 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 65 | Active PF2: 65 | Estimated P&L: ₹1,707.79

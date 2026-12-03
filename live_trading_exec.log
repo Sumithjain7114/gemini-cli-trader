@@ -258,3 +258,7 @@
    -> [PF1 FUTURES BUY] PREMIERENE.NS @ ₹963.88 | Margin Blocked: ₹60,242.50
    -> [PF2 CASH BUY]    DELHIVERY.NS @ ₹1268.98 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 65 | Active PF2: 65 | Estimated P&L: ₹1,707.79
+[2026-12-03 07:27:39] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] GMRAIRPORT.NS @ ₹1654.29 | Margin Blocked: ₹103,393.12
+   -> [PF2 CASH BUY]    INDHOTEL.NS @ ₹1014.57 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 66 | Active PF2: 66 | Estimated P&L: ₹-1,376.47

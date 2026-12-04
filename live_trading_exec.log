@@ -262,3 +262,7 @@
    -> [PF1 FUTURES BUY] GMRAIRPORT.NS @ ₹1654.29 | Margin Blocked: ₹103,393.12
    -> [PF2 CASH BUY]    INDHOTEL.NS @ ₹1014.57 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 66 | Active PF2: 66 | Estimated P&L: ₹-1,376.47
+[2026-12-04 09:35:34] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] BSE.NS @ ₹971.91 | Margin Blocked: ₹60,744.38
+   -> [PF2 CASH BUY]    BSE.NS @ ₹1587.91 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 67 | Active PF2: 67 | Estimated P&L: ₹1,951.45

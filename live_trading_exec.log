@@ -270,3 +270,7 @@
    -> [PF1 FUTURES BUY] SONACOMS.NS @ ₹1219.34 | Margin Blocked: ₹76,208.75
    -> [PF2 CASH BUY]    BAJAJHLDNG.NS @ ₹1287.36 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 68 | Active PF2: 68 | Estimated P&L: ₹1,212.23
+[2026-12-07 18:32:02] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] UNITDSPR.NS @ ₹1505.85 | Margin Blocked: ₹94,115.62
+   -> [PF2 CASH BUY]    ASHOKLEY.NS @ ₹1156.02 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 69 | Active PF2: 69 | Estimated P&L: ₹-1,295.40

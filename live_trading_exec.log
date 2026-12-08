@@ -274,3 +274,7 @@
    -> [PF1 FUTURES BUY] UNITDSPR.NS @ ₹1505.85 | Margin Blocked: ₹94,115.62
    -> [PF2 CASH BUY]    ASHOKLEY.NS @ ₹1156.02 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 69 | Active PF2: 69 | Estimated P&L: ₹-1,295.40
+[2026-12-08 19:40:33] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] RBLBANK.NS @ ₹761.44 | Margin Blocked: ₹47,590.00
+   -> [PF2 CASH BUY]    ICICIGI.NS @ ₹1967.27 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 70 | Active PF2: 70 | Estimated P&L: ₹1,831.70

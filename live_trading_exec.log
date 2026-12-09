@@ -278,3 +278,7 @@
    -> [PF1 FUTURES BUY] RBLBANK.NS @ ₹761.44 | Margin Blocked: ₹47,590.00
    -> [PF2 CASH BUY]    ICICIGI.NS @ ₹1967.27 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 70 | Active PF2: 70 | Estimated P&L: ₹1,831.70
+[2026-12-09 21:50:16] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] NESTLEIND.NS @ ₹1884.23 | Margin Blocked: ₹117,764.38
+   -> [PF2 CASH BUY]    TATACONSUM.NS @ ₹1214.9 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 71 | Active PF2: 71 | Estimated P&L: ₹-965.30

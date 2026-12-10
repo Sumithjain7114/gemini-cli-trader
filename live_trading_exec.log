@@ -282,3 +282,7 @@
    -> [PF1 FUTURES BUY] NESTLEIND.NS @ ₹1884.23 | Margin Blocked: ₹117,764.38
    -> [PF2 CASH BUY]    TATACONSUM.NS @ ₹1214.9 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 71 | Active PF2: 71 | Estimated P&L: ₹-965.30
+[2026-12-10 23:27:09] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] SOLARINDS.NS @ ₹459.46 | Margin Blocked: ₹28,716.25
+   -> [PF2 CASH BUY]    IRFC.NS @ ₹1533.89 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 72 | Active PF2: 72 | Estimated P&L: ₹840.33

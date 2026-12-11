@@ -286,3 +286,7 @@
    -> [PF1 FUTURES BUY] SOLARINDS.NS @ ₹459.46 | Margin Blocked: ₹28,716.25
    -> [PF2 CASH BUY]    IRFC.NS @ ₹1533.89 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 72 | Active PF2: 72 | Estimated P&L: ₹840.33
+[2026-12-12 00:47:22] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] PNB.NS @ ₹383.78 | Margin Blocked: ₹23,986.25
+   -> [PF2 CASH BUY]    RECLTD.NS @ ₹1383.01 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 73 | Active PF2: 73 | Estimated P&L: ₹2,057.85

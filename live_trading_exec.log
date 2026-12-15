@@ -294,3 +294,7 @@
    -> [PF1 FUTURES BUY] AMBER.NS @ ₹1042.26 | Margin Blocked: ₹65,141.25
    -> [PF2 CASH BUY]    LICI.NS @ ₹919.74 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 74 | Active PF2: 74 | Estimated P&L: ₹4,320.44
+[2026-12-16 04:23:24] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] INOXWIND.NS @ ₹734.85 | Margin Blocked: ₹45,928.12
+   -> [PF2 CASH BUY]    TMPV.NS @ ₹1809.23 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 75 | Active PF2: 75 | Estimated P&L: ₹2,320.23

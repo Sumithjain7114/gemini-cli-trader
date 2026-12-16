@@ -298,3 +298,7 @@
    -> [PF1 FUTURES BUY] INOXWIND.NS @ ₹734.85 | Margin Blocked: ₹45,928.12
    -> [PF2 CASH BUY]    TMPV.NS @ ₹1809.23 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 75 | Active PF2: 75 | Estimated P&L: ₹2,320.23
+[2026-12-16 19:39:47] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] JSWSTEEL.NS @ ₹1980.05 | Margin Blocked: ₹123,753.12
+   -> [PF2 CASH BUY]    KEI.NS @ ₹1687.33 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 76 | Active PF2: 76 | Estimated P&L: ₹3,543.69

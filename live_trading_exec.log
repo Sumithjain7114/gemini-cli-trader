@@ -302,3 +302,7 @@
    -> [PF1 FUTURES BUY] JSWSTEEL.NS @ ₹1980.05 | Margin Blocked: ₹123,753.12
    -> [PF2 CASH BUY]    KEI.NS @ ₹1687.33 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 76 | Active PF2: 76 | Estimated P&L: ₹3,543.69
+[2026-12-17 15:03:35] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] LT.NS @ ₹209.65 | Margin Blocked: ₹13,103.12
+   -> [PF2 CASH BUY]    TATAPOWER.NS @ ₹1280.57 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 77 | Active PF2: 77 | Estimated P&L: ₹-529.27

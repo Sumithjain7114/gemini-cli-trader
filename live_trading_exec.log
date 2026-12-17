@@ -306,3 +306,7 @@
    -> [PF1 FUTURES BUY] LT.NS @ ₹209.65 | Margin Blocked: ₹13,103.12
    -> [PF2 CASH BUY]    TATAPOWER.NS @ ₹1280.57 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 77 | Active PF2: 77 | Estimated P&L: ₹-529.27
+[2026-12-17 21:32:46] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] JINDALSTEL.NS @ ₹937.49 | Margin Blocked: ₹58,593.12
+   -> [PF2 CASH BUY]    ONGC.NS @ ₹973.33 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 78 | Active PF2: 78 | Estimated P&L: ₹3,473.50

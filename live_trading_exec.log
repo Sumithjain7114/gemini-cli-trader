@@ -314,3 +314,7 @@
    -> [PF1 FUTURES BUY] OFSS.NS @ ₹1899.17 | Margin Blocked: ₹118,698.12
    -> [PF2 CASH BUY]    ATHERENERG.NS @ ₹541.73 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 79 | Active PF2: 79 | Estimated P&L: ₹2,718.76
+[2026-12-18 21:24:00] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] ADANIENSOL.NS @ ₹1318.78 | Margin Blocked: ₹82,423.75
+   -> [PF2 CASH BUY]    PAGEIND.NS @ ₹437.12 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 80 | Active PF2: 80 | Estimated P&L: ₹-779.66

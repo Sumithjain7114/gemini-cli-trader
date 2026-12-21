@@ -318,3 +318,7 @@
    -> [PF1 FUTURES BUY] ADANIENSOL.NS @ ₹1318.78 | Margin Blocked: ₹82,423.75
    -> [PF2 CASH BUY]    PAGEIND.NS @ ₹437.12 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 80 | Active PF2: 80 | Estimated P&L: ₹-779.66
+[2026-12-21 15:51:32] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] MARUTI.NS @ ₹1356.69 | Margin Blocked: ₹84,793.12
+   -> [PF2 CASH BUY]    INDUSTOWER.NS @ ₹1909.23 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 81 | Active PF2: 81 | Estimated P&L: ₹2,719.48

@@ -326,3 +326,7 @@
    -> [PF1 FUTURES BUY] MFSL.NS @ ₹1940.0 | Margin Blocked: ₹121,250.00
    -> [PF2 CASH BUY]    ITC.NS @ ₹223.81 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 82 | Active PF2: 82 | Estimated P&L: ₹2,143.96
+[2026-12-22 15:29:36] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] SBILIFE.NS @ ₹1648.94 | Margin Blocked: ₹103,058.75
+   -> [PF2 CASH BUY]    DELHIVERY.NS @ ₹1828.85 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 83 | Active PF2: 83 | Estimated P&L: ₹740.86

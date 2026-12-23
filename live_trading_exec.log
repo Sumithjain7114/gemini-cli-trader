@@ -338,3 +338,7 @@
    -> [PF1 FUTURES BUY] ADANIPOWER.NS @ ₹1378.12 | Margin Blocked: ₹86,132.50
    -> [PF2 CASH BUY]    KOTAKBANK.NS @ ₹1332.65 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 85 | Active PF2: 85 | Estimated P&L: ₹-1,273.63
+[2026-12-23 22:24:34] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] UNOMINDA.NS @ ₹1813.52 | Margin Blocked: ₹113,345.00
+   -> [PF2 CASH BUY]    BAJAJ-AUTO.NS @ ₹1957.53 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 86 | Active PF2: 86 | Estimated P&L: ₹-612.56

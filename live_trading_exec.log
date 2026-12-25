@@ -354,3 +354,7 @@
    -> [PF1 FUTURES BUY] GAIL.NS @ ₹1356.62 | Margin Blocked: ₹84,788.75
    -> [PF2 CASH BUY]    BDL.NS @ ₹1269.24 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 89 | Active PF2: 89 | Estimated P&L: ₹2,279.38
+[2026-12-25 22:45:05] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] BAJAJHLDNG.NS @ ₹1572.5 | Margin Blocked: ₹98,281.25
+   -> [PF2 CASH BUY]    CONCOR.NS @ ₹363.74 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 90 | Active PF2: 90 | Estimated P&L: ₹2,953.69

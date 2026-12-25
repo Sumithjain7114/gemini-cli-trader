@@ -350,3 +350,7 @@
    -> [PF1 FUTURES BUY] COFORGE.NS @ ₹1905.12 | Margin Blocked: ₹119,070.00
    -> [PF2 CASH BUY]    ANGELONE.NS @ ₹909.2 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 88 | Active PF2: 88 | Estimated P&L: ₹4,000.40
+[2026-12-25 15:39:44] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] GAIL.NS @ ₹1356.62 | Margin Blocked: ₹84,788.75
+   -> [PF2 CASH BUY]    BDL.NS @ ₹1269.24 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 89 | Active PF2: 89 | Estimated P&L: ₹2,279.38

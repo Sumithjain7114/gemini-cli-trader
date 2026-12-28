@@ -358,3 +358,7 @@
    -> [PF1 FUTURES BUY] BAJAJHLDNG.NS @ ₹1572.5 | Margin Blocked: ₹98,281.25
    -> [PF2 CASH BUY]    CONCOR.NS @ ₹363.74 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 90 | Active PF2: 90 | Estimated P&L: ₹2,953.69
+[2026-12-28 16:37:50] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] UNITDSPR.NS @ ₹1008.72 | Margin Blocked: ₹63,045.00
+   -> [PF2 CASH BUY]    TMPV.NS @ ₹380.73 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 91 | Active PF2: 91 | Estimated P&L: ₹-434.19

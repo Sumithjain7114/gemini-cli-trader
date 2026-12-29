@@ -362,3 +362,7 @@
    -> [PF1 FUTURES BUY] UNITDSPR.NS @ ₹1008.72 | Margin Blocked: ₹63,045.00
    -> [PF2 CASH BUY]    TMPV.NS @ ₹380.73 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 91 | Active PF2: 91 | Estimated P&L: ₹-434.19
+[2026-12-29 16:12:54] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] CDSL.NS @ ₹290.06 | Margin Blocked: ₹18,128.75
+   -> [PF2 CASH BUY]    BRITANNIA.NS @ ₹1606.85 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 92 | Active PF2: 92 | Estimated P&L: ₹2,244.82

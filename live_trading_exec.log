@@ -366,3 +366,7 @@
    -> [PF1 FUTURES BUY] CDSL.NS @ ₹290.06 | Margin Blocked: ₹18,128.75
    -> [PF2 CASH BUY]    BRITANNIA.NS @ ₹1606.85 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 92 | Active PF2: 92 | Estimated P&L: ₹2,244.82
+[2026-12-29 23:49:42] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] TATASTEEL.NS @ ₹1260.17 | Margin Blocked: ₹78,760.62
+   -> [PF2 CASH BUY]    SUZLON.NS @ ₹1831.63 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 93 | Active PF2: 93 | Estimated P&L: ₹44.20

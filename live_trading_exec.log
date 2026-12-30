@@ -374,3 +374,7 @@
    -> [PF1 FUTURES BUY] SBILIFE.NS @ ₹256.33 | Margin Blocked: ₹16,020.62
    -> [PF2 CASH BUY]    GVT&D.NS @ ₹798.91 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 94 | Active PF2: 94 | Estimated P&L: ₹-345.34
+[2026-12-31 04:00:10] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] MARICO.NS @ ₹574.07 | Margin Blocked: ₹35,879.38
+   -> [PF2 CASH BUY]    BANDHANBNK.NS @ ₹1528.47 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 95 | Active PF2: 95 | Estimated P&L: ₹-658.89

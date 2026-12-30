@@ -370,3 +370,7 @@
    -> [PF1 FUTURES BUY] TATASTEEL.NS @ ₹1260.17 | Margin Blocked: ₹78,760.62
    -> [PF2 CASH BUY]    SUZLON.NS @ ₹1831.63 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 93 | Active PF2: 93 | Estimated P&L: ₹44.20
+[2026-12-30 16:00:18] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] SBILIFE.NS @ ₹256.33 | Margin Blocked: ₹16,020.62
+   -> [PF2 CASH BUY]    GVT&D.NS @ ₹798.91 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 94 | Active PF2: 94 | Estimated P&L: ₹-345.34

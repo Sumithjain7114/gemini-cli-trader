@@ -378,3 +378,7 @@
    -> [PF1 FUTURES BUY] MARICO.NS @ ₹574.07 | Margin Blocked: ₹35,879.38
    -> [PF2 CASH BUY]    BANDHANBNK.NS @ ₹1528.47 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 95 | Active PF2: 95 | Estimated P&L: ₹-658.89
+[2026-12-31 15:59:55] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] BAJAJ-AUTO.NS @ ₹305.43 | Margin Blocked: ₹19,089.38
+   -> [PF2 CASH BUY]    GLENMARK.NS @ ₹1019.61 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 96 | Active PF2: 96 | Estimated P&L: ₹3,581.07

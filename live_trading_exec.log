@@ -382,3 +382,7 @@
    -> [PF1 FUTURES BUY] BAJAJ-AUTO.NS @ ₹305.43 | Margin Blocked: ₹19,089.38
    -> [PF2 CASH BUY]    GLENMARK.NS @ ₹1019.61 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 96 | Active PF2: 96 | Estimated P&L: ₹3,581.07
+[2026-12-31 23:35:58] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] BEL.NS @ ₹1369.44 | Margin Blocked: ₹85,590.00
+   -> [PF2 CASH BUY]    BALRAMCHIN.NS @ ₹473.16 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 97 | Active PF2: 97 | Estimated P&L: ₹2,164.41

@@ -386,3 +386,7 @@
    -> [PF1 FUTURES BUY] BEL.NS @ ₹1369.44 | Margin Blocked: ₹85,590.00
    -> [PF2 CASH BUY]    BALRAMCHIN.NS @ ₹473.16 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 97 | Active PF2: 97 | Estimated P&L: ₹2,164.41
+[2027-01-01 16:23:07] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] MUTHOOTFIN.NS @ ₹321.81 | Margin Blocked: ₹20,113.12
+   -> [PF2 CASH BUY]    GODFRYPHLP.NS @ ₹970.67 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 98 | Active PF2: 98 | Estimated P&L: ₹3,141.07

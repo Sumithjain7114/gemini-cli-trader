@@ -390,3 +390,7 @@
    -> [PF1 FUTURES BUY] MUTHOOTFIN.NS @ ₹321.81 | Margin Blocked: ₹20,113.12
    -> [PF2 CASH BUY]    GODFRYPHLP.NS @ ₹970.67 | Allocated: ₹25,000.00
 📊 [PORTFOLIO STATUS] Active PF1: 98 | Active PF2: 98 | Estimated P&L: ₹3,141.07
+[2027-01-02 00:15:25] 🟢 LIVE MARKET OPEN: Scanning pools...
+   -> [PF1 FUTURES BUY] ALKEM.NS @ ₹1114.96 | Margin Blocked: ₹69,685.00
+   -> [PF2 CASH BUY]    HINDALCO.NS @ ₹958.59 | Allocated: ₹25,000.00
+📊 [PORTFOLIO STATUS] Active PF1: 99 | Active PF2: 99 | Estimated P&L: ₹4,467.66
